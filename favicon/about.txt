@@ -1,6 +1,10 @@
-This favicon was generated using the following graphics from Twitter Twemoji:
+This favicon was generated for the Luxury Dining Experience website.
 
-- Graphics Title: 1f493.svg
-- Graphics Author: Copyright 2020 Twitter, Inc and other contributors (https://github.com/twitter/twemoji)
-- Graphics Source: https://github.com/twitter/twemoji/blob/master/assets/svg/1f493.svg
-- Graphics License: CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Design: Custom gold-themed fork and knife icon
+Theme: Fine dining, elegant cuisine
+
+Attribution:
+- Fork and knife design derived from Unicode/Emoji standard
+- Color scheme: Gold (#D4AF37) on dark background
+
+License: Free for personal and educational use

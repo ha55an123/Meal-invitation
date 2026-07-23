@@ -1,29 +1,29 @@
-# 💖 Valentine Proposal Website
+# 🍽️ Luxury Dining Experience - A Special Invitation
 
-An interactive, animated Valentine proposal website that allows users to personalize romantic messages, names, and text content to create a beautiful digital surprise for their loved ones.  
+An interactive, animated luxury dining invitation website featuring a full reservation flow with ambient lighting, gold particles, and elegant animations.  
 This project works completely offline (locally) and can also be hosted online easily.
-
-> Made using ❤️ with Kimi v2 AI
 
 ---
 
 ## 🌟 Highlights
 
-- 💕 Interactive Valentine proposal flow  
-- 💌 Editable love letter message system  
-- 🎁 Gift animation screens (Teddy, Letter, Chocolate, Surprise)  
-- 🎆 Confetti, hearts & particle effects  
+- 🍽️ Interactive dining reservation flow (Lunch/Dinner selection)  
+- 📅 Animated calendar for date selection  
+- ⏰ Time slot picker (Lunch & Dinner options)  
+- 🥗 Cuisine selection with 10 food categories  
+- 🏆 Restaurant selection with ratings  
+- ✨ Confirmation screen with reservation summary  
+- ✨ Premium gold particle effects & ambient lighting  
 - 📱 Fully responsive layout  
 - ⚡ Lightweight & fast (No backend required)  
 - 🌍 Works offline & online  
-- 🧑‍💻 Easy customization for anyone  
 
 ---
 
 ## 📁 Project Structure
 
 ```
-Valentine-Proposal-Website/
+Dinner-With-My-Love/
 │
 ├── assets/
 │   └── qr/
@@ -31,7 +31,9 @@ Valentine-Proposal-Website/
 │
 ├── favicon/
 ├── css/
+│   └── style.css
 ├── js/
+│   └── script.js
 ├── index.html
 └── README.md
 
@@ -44,7 +46,7 @@ Valentine-Proposal-Website/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/thevibingteen/Valentine-Proposal-Website.git
+git clone https://github.com/thevibingteen/Dinner-With-My-Love.git
 ```
 
 OR download ZIP and extract.
@@ -77,168 +79,66 @@ in any browser:
 
 ---
 
-## ✏️ How To Customize Content
+## 🎯 How To Use
 
-You can personalize everything easily without coding experience.
-
----
-
-### 💬 Change Main Proposal Text
-
-Open:
-
-```
-index.html
-```
-
-Find:
-
-```html
-Will you be my Valentine?
-```
-
-Replace with:
-
-```html
-Will you be my Valentine, XYZ? ❤️
-```
-
----
-
-### 💌 Change Love Letter Message
-
-Open:
-
-```
-js/script.js
-```
-
-Search for:
-
-```js
-const letterMessage
-```
-
-Example:
-
-```js
-const letterMessage = "Write your romantic message here...";
-```
-
-Replace it with your custom message.
-
----
-
-### 🎀 Change Headings & Titles
-
-In `index.html`, modify text like:
-
-```html
-<h1>Hey there, Will you be my Valentine?</h1>
-```
-
-To:
-
-```html
-<h1>Hello XYZ, Will you be my Valentine?</h1>
-```
-
----
-
-### 🧸 Customize Gift Messages
-
-Each gift screen has separate content.
-
-You can edit:
-
-- Teddy message  
-- Letter content  
-- Chocolate message  
-- Surprise text  
-
-Inside:
-
-```
-index.html
-```
-
-or
-
-```
-js/script.js
-```
-
----
-
-## 🌐 Hosting Online (Free Deployment)
-
-You can make your Valentine website public online.
-
----
-
-### ✅ GitHub Pages (Recommended)
-
-Steps:
-
-1. Open your GitHub repository  
-2. Click **Settings**  
-3. Go to **Pages**  
-4. Select branch: `main`  
-5. Select folder: `/root`  
-6. Click **Save**  
-
-Your website will be live at:
-
-```
-https://valentine-proposal-website.vercel.app/
-
-```
+1. Click **"Begin"** on the welcome screen  
+2. Choose **Lunch** or **Dinner**  
+3. Pick your preferred **date** from the calendar  
+4. Select a **time slot**  
+5. Choose your desired **cuisine**  
+6. Pick a **restaurant** and click **Reserve**  
+7. View your **confirmation summary**  
 
 ---
 
 ## 🛠 Tech Stack
 
 - HTML5  
-- CSS3 (Advanced animations & transitions)  
-- JavaScript (Interactive effects & logic)  
+- CSS3 (Advanced animations, glassmorphism, gradients)  
+- JavaScript (Canvas particles, interactive flow, calendar engine)  
 
 No frameworks used — pure frontend.
 
 ---
 
-## 💡 Use Cases
+## 🎨 Features
 
-This project can be used for:
+### Visual Effects
+- ✦ Gold particle system with glowing orbs  
+- ✦ Ambient light managers with bokeh effects  
+- ✦ Gold/cream confetti celebration  
+- ✦ Light trail following cursor  
+- ✦ Glassmorphism UI with gold accents  
+- ✦ Smooth screen transitions  
 
-- Valentine proposal website  
-- Anniversary surprise page  
-- Birthday love message site  
-- Romantic digital gift  
-- Portfolio showcase project  
-- Creative frontend animation demo  
+### Interactive Flow
+- Meal type selection (Lunch/Dinner)  
+- Dynamic date picker with weekend shortcuts  
+- Context-aware time slots (shows lunch or dinner times based on selection)  
+- Cuisine grid with burst animations  
+- Restaurant cards with ratings and reserve buttons  
+- Detailed reservation confirmation  
 
 ---
 
 ## ⚙ Performance
 
-- Optimized animations  
+- Optimized canvas animations  
 - Lightweight assets  
 - Fast loading  
-- Mobile friendly  
+- Mobile friendly with responsive design  
 
 ---
 
-## 🤝 Contribution Guidelines
+## 🤝 Contribution
 
-Contributions are welcome ❤️
-
-You can contribute by:
+Contributions are welcome. You can contribute by:
 
 - Adding new animations  
 - Improving UI/UX  
 - Fixing bugs  
 - Optimizing performance  
-- Adding new gift screens  
+- Adding new restaurant/cuisine options  
 
 ### Steps:
 
@@ -261,22 +161,13 @@ Commercial usage may require permission.
 
 ---
 
-## ⭐ Support This Project
+## ⭐ Support
 
 If you liked this project:
 
 - ⭐ Star this repository  
 - 🍴 Fork it  
 - 📢 Share with others  
-
-Your support keeps this project alive ❤️
-
----
-
-## ❤️ Credits
-
-Made using ❤️ with Kimi v2 AI  
-Designed & developed for creative learning and love-based web experiences.
 
 ---
 
@@ -286,5 +177,4 @@ If you have suggestions or ideas:
 
 Open an Issue or submit a Pull Request.
 
-Happy Coding & Spread Love 💕
-
+Happy Dining! 🍽️✨
